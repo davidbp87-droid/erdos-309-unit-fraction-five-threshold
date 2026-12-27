@@ -1,6 +1,6 @@
 # Erdős #309 — a denominator-184 witness for the integer 5
 
-Planned repository: https://github.com/davidbp87-droid/erdos-309-unit-fraction-five-threshold
+Repository: https://github.com/davidbp87-droid/erdos-309-unit-fraction-five-threshold
 
 ## Problem and convention
 
@@ -24,11 +24,15 @@ gives
 1, 6, 24, 65 respectively, also in data/witnesses.json; the sets for 3
 and 4 are the OEIS examples of Schoenfield et al., not ours).
 
-We do **not** claim T_5 = 184: a floating-point MILP search (HiGHS via
-SciPy, with exact p-adic congruence constraints added) reported
-infeasibility for N <= 183 and found the witness at N = 184, but a
-solver infeasibility report is not a proof and is not claimed as one.
-Only the exact rational verification of the witness is claimed.
+Correction (reviewer note, 2026-12-27): T_5 = 184 is already known:
+OEIS A101877 lists 1, 6, 24, 65, 184, 469, ... for these thresholds.
+Our witness is correct and attains the known value 184; it is a
+confirmation, not a new threshold. We do not ourselves prove the
+matching lower bound T_5 >= 184: a floating-point MILP search (HiGHS
+via SciPy, with exact p-adic congruence constraints added) reported
+infeasibility for N <= 183, but a solver infeasibility report is not
+a proof and is not claimed as one. The equality T_5 = 184 is cited
+from OEIS A101877.
 
 ## The reproduced lower bound a(94) <= 4
 
@@ -53,6 +57,8 @@ subset has sum <= 4, i.e. a(94) <= 4. This is Scheucher's argument
   (Yokota 1997, 2002; Croot 1999; Erdős–Graham 1980). The
   erdosproblemaday board (2026-12-26) lists #309 as DISPROVED for the
   o(log N) formulation. This package does not address the asymptotics.
+- OEIS A101877 (added 2026-12-27 after review): thresholds
+  1, 6, 24, 65, 184, 469, ..., so T_5 = 184 was already known.
 - OEIS A217693: terms through n = 83 (a(n) = 4 for 65 <= n <= 83),
   no b-file link and an empty LINKS section when checked 2026-12-26;
   Scheucher's bounds a(n) <= 4 (n <= 94), <= 5 (n <= 257), <= 6

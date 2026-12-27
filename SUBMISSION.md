@@ -2,13 +2,13 @@
 
 - Author / submitter: David Balsa <davidbp87@gmail.com>
 - Consent to submit: yes
-- Planned repository URL: https://github.com/davidbp87-droid/erdos-309-unit-fraction-five-threshold
+- Repository URL: https://github.com/davidbp87-droid/erdos-309-unit-fraction-five-threshold
 - Status: finite partial advance only. This is not a complete solution of
   Erdős problem #309 and no prize eligibility is claimed.
 
 ## Result claimed
 
-An explicit set of 106 distinct denominators, maximum 184, whose unit fractions sum to exactly 5; hence the first N representing 5 lies in [95, 184] using Scheucher's prior bound a(N) <= 4 for N <= 94.
+An explicit set of 106 distinct denominators, maximum 184, whose unit fractions sum to exactly 5; hence the first N representing 5 lies in [95, 184] using Scheucher's prior bound a(N) <= 4 for N <= 94. Correction 2026-12-27: T_5 = 184 is already known (OEIS A101877: 1, 6, 24, 65, 184, 469, ...); the witness attains the known value and is a confirmation.
 
 ## Disclosure
 
